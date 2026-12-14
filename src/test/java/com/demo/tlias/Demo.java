@@ -22,7 +22,7 @@ public class Demo {
         // 填写Bucket名称，例如examplebucket。
         String bucketName = "web-tlias-wjh2024";
         // 填写Object完整路径，例如exampledir/exampleobject.txt。Object完整路径中不能包含Bucket名称。
-        String objectName = "D:\\Desktop\\王嘉豪2.19-1.23工作计划表.docx";
+        String objectName = "D:\\Desktop\\工作计划表.docx";
 
         // 创建OSSClient实例。
         OSS ossClient = new OSSClientBuilder().build(endpoint, credentialsProvider);
